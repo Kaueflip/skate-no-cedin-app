@@ -20,6 +20,7 @@ import {
   ClipboardCheck,
   BookOpen,
   BriefcaseBusiness,
+  Award,
 } from "lucide-react"
 
 import { createClient } from "@/lib/supabase-browser"
@@ -51,6 +52,7 @@ const menuItems = [
   { title: "Frequência", url: "/attendance", icon: ClipboardCheck },
   { title: "Professores", url: "/teachers", icon: BriefcaseBusiness },
   { title: "Relatórios", url: "/reports", icon: BarChart3 },
+  { title: "Certificados", url: "/certificates", icon: Award },
   { title: "Manual do Sistema", url: "/manual", icon: BookOpen },
 ]
 
